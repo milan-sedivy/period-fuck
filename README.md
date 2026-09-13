@@ -37,6 +37,7 @@ fn period() {
     .. .. .. .. ..=..  .. .. .. .. ..=..  .. .. .. .. ..=..  .. .. .. .. ..=..  .. .. .. .. ..=..  .. .. .. .. ..=..  .. .. .. .. ..=..  .. .. .. .. ..=..  {() ..};
     .. ..= .. .. .. .. ..= ..{ ().. };
     .. ..= ..{ ().. };
+}
 ```
 
 This is 100% valid Rust code, based on what is transcribed here: [rust-lang/reference/expressions](https://doc.rust-lang.org/reference/expressions.html)
