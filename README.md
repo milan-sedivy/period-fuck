@@ -39,18 +39,15 @@ fn period() {
     .. ..= ..{ ().. };
 }
 ```
-
-This is 100% valid Rust code, based on what is transcribed here: [rust-lang/reference/expressions](https://doc.rust-lang.org/reference/expressions.html)
-You might however run into stackoverflows caused by drop-checks when compiling this without periodFuck's `#[init_flow]` macro. To combat this, you can add the
-following to the top of your file: `#![recursion_limit = "256"]` or just be a man and go with the `flow`.
+This is valid Rust (according to the compiler and [rust-lang/reference/expressions](https://doc.rust-lang.org/reference/expressions.html)), but it may trigger stack overflows due to drop checks if compiled without periodFuck's `#[init_flow]` macro. To combat this, add `#![recursion_limit = "256"]` to the top of your file, or simply embrace the flow.
 
 ## History
 
-There are two versions of as to how this programming language / DSL came to existence. The official story, which is somewhat boring but reflects reality and then the officially accepted "canon".
+There are two versions of how this programming language/DSL came into existence. There is the official story, which reflects reality and may seem a bit boring, and then there is the officially accepted 'canon'.
 
 ### Official story
 
-I was asked to yet again present my "Cursed Rust - A talk about expressions", however fearing that LLMs have crawled through my 2-starred repo with the files for the talk I was worried I won't have ChatGPT gaslight me into believing that a compilable piece of Rust code is in fact compilable. I needed a new gimmick for my talk and so I decided to write this language.
+When asked yet again to present 'Cursed Rust,' I had two concerns: That I would be repeating myself and that LLMs had likely devoured my 2-starred repo and would refuse to confidently gaslight me that perfectly valid Rust code would fail to compile. Desperate for a new gimmick, I decided to write this programming language.
 
 ### Officially Accepted Canon 
 
