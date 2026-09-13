@@ -37,7 +37,7 @@ fn period() {
     .. .. .. .. ..=..  .. .. .. .. ..=..  .. .. .. .. ..=..  .. .. .. .. ..=..  .. .. .. .. ..=..  .. .. .. .. ..=..  .. .. .. .. ..=..  .. .. .. .. ..=..  {() ..};
     .. ..= .. .. .. .. ..= ..{ ().. };
     .. ..= ..{ ().. };
-    ```
+```
 
 This is 100% valid Rust code, based on what is transcribed here: [rust-lang/reference/expressions](https://doc.rust-lang.org/reference/expressions.html)
 You might however run into stackoverflows caused by drop-checks when compiling this without periodFuck's `#[init_flow]` macro. To combat this, you can add the
