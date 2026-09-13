@@ -75,4 +75,27 @@ Experts in Cimrmanology have noted that it bares a lot of resemblance to brainfu
 very similar to those of brainfuck:
 
 
+| Instructions | Brainfuck | periodFuck | TPS (assumed) |
+|---|---|---|---|
+| Move pointer right | `>` | `.. ..=..` | `.. .. _ ..` |
+| Move pointer left | `<` | `.. .. ..=..` | `.. .. .. _ ..` |
+| Increment current cell | `+` | `.. .. .. ..=..` | `.. .. .. .. _ ..` |
+| Decrement current cell | `-` | `.. .. .. .. ..=..` | `.. .. .. .. .. _ ..` |
+| Output current cell | `.` | `{() ..};` | `.. .. .. .. .. .. _ ..` |
+| Input into current cell | `,` | `{.. ()};` | `.. .. .. .. .. .. .. _ ..` |
+| Loop while current cell is not zero | `[` `]` | `{` `};` | `.. .. .. .. .. .. .. .. _ ..` `.. .. .. .. .. .. .. .. .. _ ..` |
 
+A Program in periodFuck's terminology is refered to as a period. Starting a period requires you to initialize the flow. This is brilliantly captured using Rust's procedural macro system:
+
+```rust
+// Use the following macro in order to initialize the flow of the period
+#[init_flow] 
+fn period() { // there is no main() just a period()
+ // periodFuck code
+}
+```
+
+Although not required the file extension should be `.fuck`
+### Tips & Tricks
+
+Many experts believe it is much easier to write brainfuck and translate it to periodFuck once satisfied with the output. As the author, I agree.
