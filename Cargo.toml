@@ -1,5 +1,5 @@
 [package]
-name = "period_fuck"
+name = "period-fuck"
 version = "0.1.0"
 edition = "2024"
 description = "A blazingly-fast flavor of brainfuck, fully compilable as Rust code"

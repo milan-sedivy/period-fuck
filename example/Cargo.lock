@@ -3,7 +3,7 @@
 version = 4
 
 [[package]]
-name = "period_fuck"
+name = "period-fuck"
 version = "0.1.0"
 dependencies = [
  "proc-macro2",
@@ -15,7 +15,7 @@ dependencies = [
 name = "pf_helloworld"
 version = "0.1.0"
 dependencies = [
- "period_fuck",
+ "period-fuck",
 ]
 
 [[package]]
