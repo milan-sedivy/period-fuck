@@ -2,6 +2,12 @@
 name = "period_fuck"
 version = "0.1.0"
 edition = "2024"
+description = "A blazingly-fast flavor of brainfuck, fully compilable as Rust code"
+license = "MIT"
+repository = "https://github.com/milan-sedivy/period-fuck"
+readme = "README.md"
+keywords = ["brainfuck", "production-ready", "enterprise", "science", "memory-management"]
+categories = ["compilers", "development-tools::procedural-macro-helpers"]
 
 [lib]
 proc-macro = true
